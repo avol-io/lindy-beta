@@ -1,7 +1,28 @@
 [
   {
+    "version": "v1.1.0-beta.2",
+    "date": "2026-12-26T19:57:41.166Z",
+    "changes": [
+      {
+        "type": "improved",
+        "en": "In Review, each phrase has a colored border that sets it apart from the others. The steps of a block are grouped too, under the block name.",
+        "it": "Nel Ripasso ogni frase ha un bordo colorato che la distingue dalle altre. Anche i passi di un blocco sono raggruppati, sotto il nome del blocco."
+      },
+      {
+        "type": "new",
+        "en": "Settings now has \"Sync now\", with the time of the last Google Drive sync. When you return to the app, it only syncs if you have changes to save or at least 5 minutes have passed.",
+        "it": "In Impostazioni trovi \"Sincronizza ora\", con l'ora dell'ultima sincronizzazione con Google Drive. Quando torni sull'app, la sincronizzazione parte solo se hai modifiche da salvare o se sono passati almeno 5 minuti."
+      },
+      {
+        "type": "improved",
+        "en": "The app has a new icon: a couple dancing Lindy Hop. You also see it next to the title. The bottom menu has new symbols too: a record, two footprints and a dance shoe. All the button signs are redrawn in the same style.",
+        "it": "L'app ha una nuova icona: una coppia che balla il Lindy Hop. La trovi anche accanto al titolo. Nuovi anche i simboli del menu in basso: un disco, due impronte e una scarpa da ballo. Ridisegnati nello stesso stile anche tutti i segni dei pulsanti."
+      }
+    ]
+  },
+  {
     "version": "v1.1.0-beta.1",
-    "date": "2026-12-26T19:30:53.085Z",
+    "date": "2026-12-26T19:29:41Z",
     "changes": [
       {
         "type": "new",

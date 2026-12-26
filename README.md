@@ -1,4 +1,4 @@
 # Lindy Beta
 
-Build v1.1.0-beta.1, generata da https://github.com/avol-io/lindy.
+Build v1.1.0-beta.2, generata da https://github.com/avol-io/lindy.
 Non modificare a mano: ogni beta sostituisce tutto.
