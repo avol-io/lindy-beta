@@ -1,0 +1,165 @@
+{
+  "v": 2,
+  "passi": [
+    {
+      "id": "P1",
+      "nome": "Send Out",
+      "cat": "base",
+      "durata": 8,
+      "da": "chiusa",
+      "a": "aperta",
+      "desc": "Crea distanza tra leader e follower. Spesso apre la sequenza.",
+      "upd": 0
+    },
+    {
+      "id": "P2",
+      "nome": "Cambio Basic",
+      "cat": "base",
+      "durata": 6,
+      "da": "aperta",
+      "a": "aperta",
+      "desc": "Leader e follower si scambiano di posto.",
+      "upd": 0
+    },
+    {
+      "id": "P3",
+      "nome": "Cambio Cross Hand",
+      "cat": "base",
+      "durata": 6,
+      "da": "aperta",
+      "a": "aperta",
+      "desc": "Cambio di posto con connessione delle mani incrociata.",
+      "upd": 0
+    },
+    {
+      "id": "P4",
+      "nome": "Pull In",
+      "cat": "base",
+      "durata": 6,
+      "da": "aperta",
+      "a": "chiusa",
+      "desc": "Richiama il follower verso il leader e riduce la distanza.",
+      "upd": 0
+    },
+    {
+      "id": "P5",
+      "nome": "Rock Step",
+      "cat": "base",
+      "durata": 2,
+      "da": "ovunque",
+      "a": "come partenza",
+      "desc": "Movimento ritmico: trasferimento del peso avanti e indietro.",
+      "upd": 0
+    },
+    {
+      "id": "P6",
+      "nome": "Break",
+      "cat": "break",
+      "durata": 8,
+      "da": "ovunque",
+      "a": "come partenza",
+      "desc": "Pausa o accento, collegato alla musica.",
+      "upd": 0
+    }
+  ],
+  "categorie": [
+    {
+      "id": "base",
+      "nome": "Passi base",
+      "upd": 0
+    },
+    {
+      "id": "break",
+      "nome": "Break",
+      "upd": 0
+    }
+  ],
+  "blocchi": [
+    {
+      "id": "B1",
+      "nome": "Blocco 1",
+      "upd": 0,
+      "items": [
+        {
+          "ref": "P1"
+        },
+        {
+          "ref": "P2"
+        },
+        {
+          "ref": "P3"
+        },
+        {
+          "ref": "P4"
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "nome": "Blocco 2",
+      "upd": 0,
+      "items": [
+        {
+          "ref": "P5"
+        },
+        {
+          "ref": "P6"
+        }
+      ]
+    }
+  ],
+  "sequenze": [
+    {
+      "id": "S1",
+      "nome": "Sequenza di esempio",
+      "upd": 0,
+      "brano": {
+        "titolo": "",
+        "link": "",
+        "bpm": ""
+      },
+      "sezioni": [
+        {
+          "id": "S1-s1",
+          "nome": "Tema",
+          "parti": [
+            {
+              "id": "S1-c1",
+              "tipo": "aaba",
+              "frasi": [
+                {
+                  "id": "S1-c1-f1",
+                  "items": [
+                    {
+                      "id": "S1-i1",
+                      "ref": "B1",
+                      "t": 0
+                    },
+                    {
+                      "id": "S1-i2",
+                      "ref": "B2",
+                      "t": 26
+                    }
+                  ]
+                },
+                {
+                  "id": "S1-c1-f2",
+                  "items": []
+                },
+                {
+                  "id": "S1-c1-f3",
+                  "items": []
+                },
+                {
+                  "id": "S1-c1-f4",
+                  "items": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tomb": {}
+}

@@ -1,7 +1,23 @@
 [
   {
+    "version": "v1.1.0-beta.1",
+    "date": "2026-12-26T19:30:53.085Z",
+    "changes": [
+      {
+        "type": "new",
+        "en": "In ⚙ Settings › Load file you can merge a file with your data. You first see what is added and what is replaced, and you choose what to take.",
+        "it": "Da ⚙ Impostazioni › Carica file unisci un file ai tuoi dati. Prima vedi che cosa si aggiunge e che cosa si sostituisce, e scegli tu che cosa prendere."
+      },
+      {
+        "type": "new",
+        "en": "In ⚙ Settings › Share you download a file with all your moves, blocks and sequences, to keep or to pass on.",
+        "it": "Da ⚙ Impostazioni › Condividi scarichi un file con tutti i tuoi passi, blocchi e sequenze, da tenere o da passare a chi vuoi."
+      }
+    ]
+  },
+  {
     "version": "v1.0.0-beta.1",
-    "date": "2026-12-26T16:39:03.014Z",
+    "date": "2026-12-26T16:18:57Z",
     "changes": [
       {
         "type": "new",

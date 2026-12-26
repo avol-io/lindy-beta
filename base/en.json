@@ -1,0 +1,165 @@
+{
+  "v": 2,
+  "passi": [
+    {
+      "id": "P1",
+      "nome": "Send Out",
+      "cat": "base",
+      "durata": 8,
+      "da": "chiusa",
+      "a": "aperta",
+      "desc": "Creates distance between leader and follower. Often opens the sequence.",
+      "upd": 0
+    },
+    {
+      "id": "P2",
+      "nome": "Basic Change",
+      "cat": "base",
+      "durata": 6,
+      "da": "aperta",
+      "a": "aperta",
+      "desc": "Leader and follower change places.",
+      "upd": 0
+    },
+    {
+      "id": "P3",
+      "nome": "Cross Hand Change",
+      "cat": "base",
+      "durata": 6,
+      "da": "aperta",
+      "a": "aperta",
+      "desc": "Change of places with a crossed hand connection.",
+      "upd": 0
+    },
+    {
+      "id": "P4",
+      "nome": "Pull In",
+      "cat": "base",
+      "durata": 6,
+      "da": "aperta",
+      "a": "chiusa",
+      "desc": "Brings the follower back towards the leader and closes the distance.",
+      "upd": 0
+    },
+    {
+      "id": "P5",
+      "nome": "Rock Step",
+      "cat": "base",
+      "durata": 2,
+      "da": "ovunque",
+      "a": "come partenza",
+      "desc": "Rhythmic movement: the weight shifts back and forth.",
+      "upd": 0
+    },
+    {
+      "id": "P6",
+      "nome": "Break",
+      "cat": "break",
+      "durata": 8,
+      "da": "ovunque",
+      "a": "come partenza",
+      "desc": "A pause or an accent, tied to the music.",
+      "upd": 0
+    }
+  ],
+  "categorie": [
+    {
+      "id": "base",
+      "nome": "Basic moves",
+      "upd": 0
+    },
+    {
+      "id": "break",
+      "nome": "Break",
+      "upd": 0
+    }
+  ],
+  "blocchi": [
+    {
+      "id": "B1",
+      "nome": "Block 1",
+      "upd": 0,
+      "items": [
+        {
+          "ref": "P1"
+        },
+        {
+          "ref": "P2"
+        },
+        {
+          "ref": "P3"
+        },
+        {
+          "ref": "P4"
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "nome": "Block 2",
+      "upd": 0,
+      "items": [
+        {
+          "ref": "P5"
+        },
+        {
+          "ref": "P6"
+        }
+      ]
+    }
+  ],
+  "sequenze": [
+    {
+      "id": "S1",
+      "nome": "Example sequence",
+      "upd": 0,
+      "brano": {
+        "titolo": "",
+        "link": "",
+        "bpm": ""
+      },
+      "sezioni": [
+        {
+          "id": "S1-s1",
+          "nome": "Theme",
+          "parti": [
+            {
+              "id": "S1-c1",
+              "tipo": "aaba",
+              "frasi": [
+                {
+                  "id": "S1-c1-f1",
+                  "items": [
+                    {
+                      "id": "S1-i1",
+                      "ref": "B1",
+                      "t": 0
+                    },
+                    {
+                      "id": "S1-i2",
+                      "ref": "B2",
+                      "t": 26
+                    }
+                  ]
+                },
+                {
+                  "id": "S1-c1-f2",
+                  "items": []
+                },
+                {
+                  "id": "S1-c1-f3",
+                  "items": []
+                },
+                {
+                  "id": "S1-c1-f4",
+                  "items": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tomb": {}
+}
