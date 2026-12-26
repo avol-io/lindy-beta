@@ -1,0 +1,23 @@
+[
+  {
+    "version": "v1.0.0-beta.1",
+    "date": "2026-12-26T16:39:03.014Z",
+    "changes": [
+      {
+        "type": "new",
+        "en": "Dark theme. The app follows your phone's settings, or you can choose it in ⚙ Settings.",
+        "it": "Tema scuro. L'app segue le impostazioni del telefono, oppure lo scegli tu da ⚙ Impostazioni."
+      },
+      {
+        "type": "new",
+        "en": "The app now speaks English too. It uses your browser's language, or you can choose it in ⚙ Settings.",
+        "it": "L'app ora è anche in inglese. Usa la lingua del browser, oppure la scegli tu da ⚙ Impostazioni."
+      },
+      {
+        "type": "new",
+        "en": "When a new version comes out, the app tells you, shows what's new and installs it when you want. Find it all in ⚙ Settings › What's new.",
+        "it": "Quando esce una nuova versione l'app te lo dice, ti mostra le novità e la installa quando vuoi tu. Le ritrovi in ⚙ Impostazioni › Novità."
+      }
+    ]
+  }
+]

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <title>Lindy Beta</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Il mio repertorio di Lindy Hop: passi, blocchi e sequenze."
+    />
+    <meta name="theme-color" content="#fffaf5" />
+    <script>
+      // Il tema prima del primo disegno, come in src/lib/preferenze.ts.
+      (function () {
+        var tema = null;
+        try {
+          tema = localStorage.getItem('lindy-beta.tema');
+        } catch (e) {
+          // Dati del sito bloccati: si segue il sistema.
+        }
+        if (tema !== 'scuro' && tema !== 'chiaro')
+          tema = matchMedia('(prefers-color-scheme: dark)').matches
+            ? 'scuro'
+            : 'chiaro';
+        document.documentElement.dataset.tema = tema;
+      })();
+    </script>
+    <link rel="icon" href="/lindy-beta/icons-beta/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/lindy-beta/icons-beta/icon-180.png" />
+    <script type="module" crossorigin src="/lindy-beta/assets/index-JAB8xjQf.js"></script>
+    <link rel="stylesheet" crossorigin href="/lindy-beta/assets/index-JHYVOC_d.css">
+  <link rel="manifest" href="/lindy-beta/manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+    <script src="https://accounts.google.com/gsi/client" async></script>
+  </body>
+</html>
