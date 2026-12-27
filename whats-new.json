@@ -1,7 +1,18 @@
 [
   {
+    "version": "v1.1.0-beta.6",
+    "date": "2026-12-27T13:53:48.838Z",
+    "changes": [
+      {
+        "type": "new",
+        "en": "A move can last 0 counts: it becomes a marker, which reminds you of something or changes the position between open and closed. With + Note in \"Next\" you write a note that stays only in that sequence or block. Update the app on all your devices.",
+        "it": "Un passo può durare 0 tempi: diventa un segnaposto, che ricorda qualcosa o cambia la posizione da aperta a chiusa e viceversa. Con + Nota in \"Prossimo\" scrivi un appunto che resta solo in quella sequenza o in quel blocco. Aggiorna l'app su tutti i tuoi dispositivi."
+      }
+    ]
+  },
+  {
     "version": "v1.1.0-beta.5",
-    "date": "2026-12-27T11:15:51.053Z",
+    "date": "2026-12-27T11:14:16Z",
     "changes": [
       {
         "type": "new",
