@@ -1,7 +1,33 @@
 [
   {
+    "version": "v1.1.0-beta.4",
+    "date": "2026-12-27T09:56:34.246Z",
+    "changes": [
+      {
+        "type": "new",
+        "en": "Next to Undo there is a Redo arrow: it brings back the changes you undid, until you make a new one.",
+        "it": "Accanto ad Annulla c'è la freccia Ripeti: rimette le modifiche che hai annullato, finché non ne fai una nuova."
+      },
+      {
+        "type": "improved",
+        "en": "Cards for sequences, blocks and moves have a little more shadow and stand out better from the background.",
+        "it": "Le schede di sequenze, blocchi e passi hanno un po' più di ombra e si distinguono meglio dallo sfondo."
+      },
+      {
+        "type": "new",
+        "en": "Use the × next to the title to delete a phrase, a Chorus or a section. If it contains moves you need a second tap, and you can always undo.",
+        "it": "Con la × accanto al titolo elimini una frase, un Chorus o una sezione. Se ci sono dei passi serve un secondo tocco, e puoi sempre annullare."
+      },
+      {
+        "type": "improved",
+        "en": "The \"Next\" panel and the windows have a thin border and a slightly stronger shadow, so they stand out from what is behind them.",
+        "it": "Il riquadro \"Prossimo\" e le finestre hanno un bordo sottile e un'ombra un po' più marcata: si distinguono meglio da ciò che c'è sotto."
+      }
+    ]
+  },
+  {
     "version": "v1.1.0-beta.3",
-    "date": "2026-12-27T09:20:22.754Z",
+    "date": "2026-12-27T09:18:49Z",
     "changes": [
       {
         "type": "new",
