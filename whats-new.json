@@ -1,7 +1,18 @@
 [
   {
+    "version": "v1.1.0-beta.7",
+    "date": "2026-12-27T14:59:10.535Z",
+    "changes": [
+      {
+        "type": "new",
+        "en": "There are more starting moves, with better explanations: new ones include Tuck Turn, Duck Walk, Box Step and Stomp, with the Jazz step and Marker categories. Some existing moves change name or length: check the sequences that use them. The versions you edited stay yours.",
+        "it": "I passi di partenza sono più numerosi e spiegati meglio: tra i nuovi Tuck Turn, Duck Walk, Box Step e Stomp, con le categorie Jazz step e Segnaposto. Alcuni passi già presenti cambiano nome o durata: controlla le sequenze che li usano. Le versioni che hai modificato restano le tue."
+      }
+    ]
+  },
+  {
     "version": "v1.1.0-beta.6",
-    "date": "2026-12-27T13:53:48.838Z",
+    "date": "2026-12-27T13:52:33Z",
     "changes": [
       {
         "type": "new",

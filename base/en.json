@@ -4,62 +4,242 @@
     {
       "id": "P1",
       "nome": "Send Out",
+      "upd": 0,
       "cat": "base",
-      "durata": 8,
+      "durata": 6,
       "da": "chiusa",
       "a": "aperta",
-      "desc": "Creates distance between leader and follower. Often opens the sequence.",
-      "upd": 0
+      "desc": "From closed position, build a slight elastic tension in the connection with the follower during the rock step. Use the release of this tension to guide her outwards until you reach open position. Finish by keeping the connection and preparing the next move."
     },
     {
       "id": "P2",
-      "nome": "Basic Change",
+      "nome": "Change of Places (Basic)",
+      "upd": 0,
       "cat": "base",
       "durata": 6,
       "da": "aperta",
       "a": "aperta",
-      "desc": "Leader and follower change places.",
-      "upd": 0
+      "desc": "From open position, make room for the follower during the rock step. On the first triple step, \"look at your watch\" by raising your arm and start taking the follower's place; use the last triple step to centre yourself well.\n\nWATCH OUT: during the two triple steps, more towards the second, you have to choose whether to place your hands for the cross hand or the other hand"
     },
     {
       "id": "P3",
       "nome": "Cross Hand Change",
+      "upd": 0,
       "cat": "base",
       "durata": 6,
       "da": "aperta",
       "a": "aperta",
-      "desc": "Change of places with a crossed hand connection.",
-      "upd": 0
+      "desc": "From open position with crossed hands, make room for the follower during the rock step. On the first triple step, guide the follower through the change of places, letting her pass in front of the leader and releasing the hand; on the second, centre yourself again"
     },
     {
       "id": "P4",
-      "nome": "Pull In",
+      "nome": "Send In",
+      "upd": 0,
       "cat": "base",
       "durata": 6,
       "da": "aperta",
       "a": "chiusa",
-      "desc": "Brings the follower back towards the leader and closes the distance.",
-      "upd": 0
+      "desc": "From open position, build a slight elastic tension in the connection with the follower during the rock step. Use the release of this tension to draw her inwards, guiding her back to closed position. Finish by re-establishing the connection and preparing the next move."
     },
     {
       "id": "P5",
       "nome": "Rock Step",
+      "upd": 0,
       "cat": "base",
       "durata": 2,
       "da": "ovunque",
       "a": "come partenza",
-      "desc": "Rhythmic movement: the weight shifts back and forth.",
-      "upd": 0
+      "desc": "Shift your weight onto the back leg and then bring it back onto the front leg, creating an elastic back-and-forth movement. Keep the bounce and the connection with your partner, preparing the next movement."
     },
     {
       "id": "P6",
-      "nome": "Break",
+      "nome": "Jump break (??) + bounce",
+      "upd": 0,
       "cat": "break",
-      "durata": 8,
+      "durata": 4,
+      "da": "chiusa",
+      "a": "aperta",
+      "desc": "After the rock step, prevent the triple step by bringing the weight onto the front leg. Guide the follower with a wave-like movement along her back, inviting her into the jump that takes you both to open position.\n\nFinish with a bounce."
+    },
+    {
+      "id": "P3c343fe1",
+      "nome": "Triple step triple step",
+      "upd": 0,
+      "cat": "base",
+      "durata": 4,
       "da": "ovunque",
       "a": "come partenza",
-      "desc": "A pause or an accent, tied to the music.",
-      "upd": 0
+      "desc": "Do two triple steps in a row, each made of three quick weight shifts (1&2, 3&4), alternating feet. Keep the movement smooth, light and elastic, with the typical Lindy Hop bounce."
+    },
+    {
+      "id": "P13f169ce",
+      "nome": "Other Hand Change",
+      "upd": 0,
+      "cat": "base",
+      "durata": 6,
+      "da": "aperta",
+      "a": "aperta",
+      "desc": "From open position with crossed hands, make room for the follower during the rock step. On the first triple step, guide the follower through the change of places, letting her pass in front of the leader and releasing the hand; on the second, centre yourself again"
+    },
+    {
+      "id": "P402744db",
+      "nome": "Tuck Turn",
+      "upd": 0,
+      "cat": "base",
+      "durata": 6,
+      "da": "chiusa",
+      "a": "aperta",
+      "desc": "During the rock step, rotate your torso to prepare the follower. Do a counter-rotation guided by the left hand, creating a slight elastic tension (tuck). Then raise the left hand to lead the follower into the turn and guide her through.\n\nNote: in the Tuck Turn it is important that the preparation creates an elastic compression/connection before the release, not that the follower is simply pulled or pushed."
+    },
+    {
+      "id": "P0d674704",
+      "nome": "Stomp & Groove",
+      "upd": 0,
+      "cat": "break",
+      "durata": 4,
+      "da": "chiusa",
+      "a": "chiusa",
+      "desc": "In closed position, keep the connection with your partner and do a stomp followed by a bounce, adding a slight sway of the torso and shoulders, smoothly and in coordination."
+    },
+    {
+      "id": "P4c819aef",
+      "nome": "Duck Walk",
+      "upd": 0,
+      "cat": "break",
+      "durata": 6,
+      "da": "chiusa",
+      "a": "chiusa",
+      "desc": "Do two full Duck Walks. On the third, only move the leg forward, bringing the weight but without completing the step; then shift the weight onto the back leg to get ready for the next rock step"
+    },
+    {
+      "id": "Pcc0f14d2",
+      "nome": "Chair (??)",
+      "upd": 0,
+      "cat": "break",
+      "durata": 6,
+      "da": "chiusa",
+      "a": "chiusa",
+      "desc": "After the rock step, bring the back leg perpendicular to the front one, guiding the follower as she turns and lowers into a sitting position.\n- 2 counts: hold the sitting position.\n- 2 counts: guide the follower back to standing."
+    },
+    {
+      "id": "P6b4af167",
+      "nome": "Basic step",
+      "upd": 0,
+      "cat": "base",
+      "durata": 6,
+      "da": "ovunque",
+      "a": "come partenza",
+      "desc": "rock step + triple step triple step"
+    },
+    {
+      "id": "P1bcb96d8",
+      "nome": "triple step triple step (with rotation)",
+      "upd": 0,
+      "cat": "base",
+      "durata": 4,
+      "da": "ovunque",
+      "a": "come partenza",
+      "desc": "Do two triple steps in a row, each made of three quick weight shifts (1&2, 3&4), alternating feet. Keep the movement smooth, light and elastic, with the typical Lindy Hop bounce.\n\nRotate the follower"
+    },
+    {
+      "id": "Pa006806c",
+      "nome": "Cross Step Spin",
+      "upd": 0,
+      "cat": "break",
+      "durata": 4,
+      "da": "aperta",
+      "a": "aperta",
+      "desc": "Cross one leg in front of the other and use the weight shift to do a full 360° spin on yourself. End the spin by regaining your balance and keeping the rhythm, ready for the next move."
+    },
+    {
+      "id": "P628a1724",
+      "nome": "Box Step (single bounce)",
+      "upd": 0,
+      "cat": "C4e0d385d",
+      "durata": 4,
+      "da": "aperta",
+      "a": "aperta",
+      "desc": "Draw a square with your feet, moving forward and sideways, alternating crosses and openings. Add a rhythmic bounce to every step."
+    },
+    {
+      "id": "P7fda36fe",
+      "nome": "Box Step (double bounce)",
+      "upd": 0,
+      "cat": "C4e0d385d",
+      "durata": 8,
+      "da": "aperta",
+      "a": "aperta",
+      "desc": "Draw a square with your feet, moving forward and sideways, alternating crosses and openings. Add a rhythmic bounce to every step."
+    },
+    {
+      "id": "P5680f2b6",
+      "nome": "Cross (not its real name)",
+      "upd": 0,
+      "cat": "C4e0d385d",
+      "durata": 8,
+      "da": "aperta",
+      "a": "aperta",
+      "desc": "open the right leg, return the weight to the left leg, cross in front, bounce, open the left leg, return the weight to the right leg, cross in front. \nThen either bounce or return loosely.\n\nif I got it right, the bounce should ideally be on the weight and leg shifts"
+    },
+    {
+      "id": "P63f96b66",
+      "nome": "Single Stomp",
+      "upd": 0,
+      "cat": "C4e0d385d",
+      "durata": 2,
+      "da": "aperta",
+      "a": "aperta",
+      "desc": "Do a stomp, striking the floor firmly with your foot, then bring it back to the starting position, regaining your posture and balance.\n\nDuration: 2 counts, if the first is the stomp and the second the return."
+    },
+    {
+      "id": "P78919b0a",
+      "nome": "Double Stomp",
+      "upd": 0,
+      "cat": "C4e0d385d",
+      "durata": 4,
+      "da": "aperta",
+      "a": "aperta",
+      "desc": "Do two stomps in a row with the same foot, accenting the beats and keeping the bounce.\n\nDuration:\n4 counts: two stomps followed by the recovery and the weight change."
+    },
+    {
+      "id": "P0ee08bf0",
+      "nome": "Knee Slap",
+      "upd": 0,
+      "cat": "C4e0d385d",
+      "durata": 4,
+      "da": "",
+      "a": "",
+      "desc": "Bring one or both hands to your thighs and give one or more rhythmic slaps, adding body movement and bounce to the gesture.\n\n2 counts per leg"
+    },
+    {
+      "id": "P715a249c",
+      "nome": "test note",
+      "upd": 0,
+      "cat": "C174ec5bb",
+      "durata": 0,
+      "da": "ovunque",
+      "a": "come partenza",
+      "desc": "this is a note"
+    },
+    {
+      "id": "P88fbc712",
+      "nome": "move to closed",
+      "upd": 0,
+      "cat": "C174ec5bb",
+      "durata": 0,
+      "da": "ovunque",
+      "a": "chiusa",
+      "desc": ""
+    },
+    {
+      "id": "P5ae79dff",
+      "nome": "move to open",
+      "upd": 0,
+      "cat": "C174ec5bb",
+      "durata": 0,
+      "da": "ovunque",
+      "a": "aperta",
+      "desc": ""
     }
   ],
   "categorie": [
@@ -72,16 +252,76 @@
       "id": "break",
       "nome": "Break",
       "upd": 0
+    },
+    {
+      "id": "C4e0d385d",
+      "nome": "Jazz step",
+      "upd": 0
+    },
+    {
+      "id": "C174ec5bb",
+      "nome": "Marker",
+      "upd": 0
     }
   ],
   "blocchi": [
     {
-      "id": "B1",
-      "nome": "Block 1",
+      "id": "Bddd87538",
+      "nome": "Simple Send Out - Send In",
       "upd": 0,
       "items": [
         {
+          "ref": "P6b4af167"
+        },
+        {
           "ref": "P1"
+        },
+        {
+          "ref": "P4"
+        },
+        {
+          "ref": "P6b4af167"
+        },
+        {
+          "ref": "P5"
+        },
+        {
+          "ref": "P0d674704"
+        }
+      ]
+    },
+    {
+      "id": "B40388614",
+      "nome": "Simple change of places",
+      "upd": 0,
+      "items": [
+        {
+          "ref": "P402744db"
+        },
+        {
+          "ref": "P2"
+        },
+        {
+          "ref": "P2"
+        },
+        {
+          "ref": "P4"
+        },
+        {
+          "ref": "P5"
+        },
+        {
+          "ref": "P0d674704"
+        }
+      ]
+    },
+    {
+      "id": "Bb38d2e20",
+      "nome": "Cross hand change of places",
+      "upd": 0,
+      "items": [
+        {
+          "ref": "P402744db"
         },
         {
           "ref": "P2"
@@ -91,27 +331,45 @@
         },
         {
           "ref": "P4"
-        }
-      ]
-    },
-    {
-      "id": "B2",
-      "nome": "Block 2",
-      "upd": 0,
-      "items": [
+        },
         {
           "ref": "P5"
         },
         {
-          "ref": "P6"
+          "ref": "P0d674704"
+        }
+      ]
+    },
+    {
+      "id": "B5edd57f1",
+      "nome": "Other hand change of places",
+      "upd": 0,
+      "items": [
+        {
+          "ref": "P402744db"
+        },
+        {
+          "ref": "P2"
+        },
+        {
+          "ref": "P13f169ce"
+        },
+        {
+          "ref": "P4"
+        },
+        {
+          "ref": "P5"
+        },
+        {
+          "ref": "P0d674704"
         }
       ]
     }
   ],
   "sequenze": [
     {
-      "id": "S1",
-      "nome": "Example sequence",
+      "id": "Saaf37958",
+      "nome": "Lesson sequence",
       "upd": 0,
       "brano": {
         "titolo": "",
@@ -120,39 +378,248 @@
       },
       "sezioni": [
         {
-          "id": "S1-s1",
+          "id": "S8c174d82",
           "nome": "Theme",
           "parti": [
             {
-              "id": "S1-c1",
+              "id": "P00a0c045",
               "tipo": "aaba",
               "frasi": [
                 {
-                  "id": "S1-c1-f1",
+                  "id": "P00a0c045-f1",
+                  "nome": "Phrase 1: First basic round",
                   "items": [
                     {
-                      "id": "S1-i1",
-                      "ref": "B1",
-                      "t": 0
+                      "id": "I483b0c03",
+                      "t": 0,
+                      "ref": "P88fbc712"
                     },
                     {
-                      "id": "S1-i2",
-                      "ref": "B2",
-                      "t": 26
+                      "id": "I630d6eed",
+                      "t": 0,
+                      "ref": "P6b4af167"
+                    },
+                    {
+                      "id": "I8905a19b",
+                      "t": 6,
+                      "ref": "P6b4af167"
+                    },
+                    {
+                      "id": "I7187f5d2",
+                      "t": 12,
+                      "ref": "P6b4af167"
+                    },
+                    {
+                      "id": "I0113bfe5",
+                      "t": 18,
+                      "ref": "P6b4af167"
+                    },
+                    {
+                      "id": "Ie865642c",
+                      "t": 24,
+                      "ref": "P5"
+                    },
+                    {
+                      "id": "I137047d8",
+                      "t": 26,
+                      "ref": "P6"
                     }
                   ]
                 },
                 {
-                  "id": "S1-c1-f2",
-                  "items": []
+                  "id": "P00a0c045-f2",
+                  "nome": "Phrase 2: Second basic round but open",
+                  "items": [
+                    {
+                      "id": "I80429ca2",
+                      "t": 0,
+                      "ref": "P6b4af167"
+                    },
+                    {
+                      "id": "Ie7b2aa44",
+                      "t": 6,
+                      "ref": "P6b4af167"
+                    },
+                    {
+                      "id": "Id6230ca3",
+                      "t": 12,
+                      "ref": "P6b4af167"
+                    },
+                    {
+                      "id": "I5581a7f2",
+                      "t": 18,
+                      "ref": "P6b4af167"
+                    },
+                    {
+                      "id": "I1aca2e52",
+                      "t": 24,
+                      "ref": "P5"
+                    },
+                    {
+                      "id": "I5fca1546",
+                      "t": 26,
+                      "ref": "Pa006806c"
+                    }
+                  ]
                 },
                 {
-                  "id": "S1-c1-f3",
-                  "items": []
+                  "id": "P00a0c045-f3",
+                  "nome": "Phrase 3: double freestyle",
+                  "items": [
+                    {
+                      "id": "I2581e175",
+                      "t": 0,
+                      "ref": "nota",
+                      "nota": "Leader freestyle"
+                    },
+                    {
+                      "id": "I2242ea47",
+                      "t": 0,
+                      "ref": "P7fda36fe"
+                    },
+                    {
+                      "id": "Ib75ef80d",
+                      "t": 8,
+                      "ref": "nota",
+                      "nota": "Follower freestyle 6+2 to come back in"
+                    },
+                    {
+                      "id": "If6227f76",
+                      "t": 8,
+                      "ref": "P7fda36fe"
+                    },
+                    {
+                      "id": "I84018d54",
+                      "t": 16,
+                      "ref": "P88fbc712"
+                    }
+                  ]
                 },
                 {
-                  "id": "S1-c1-f4",
-                  "items": []
+                  "id": "P00a0c045-f4",
+                  "items": [
+                    {
+                      "id": "Ia3b0bc95",
+                      "t": 0,
+                      "ref": "P6b4af167"
+                    },
+                    {
+                      "id": "Ic0bd0bf9",
+                      "t": 6,
+                      "ref": "P6b4af167"
+                    },
+                    {
+                      "id": "I403af13b",
+                      "t": 12,
+                      "ref": "P6b4af167"
+                    },
+                    {
+                      "id": "Icceb2a57",
+                      "t": 18,
+                      "ref": "P6b4af167"
+                    },
+                    {
+                      "id": "I12f2ffbe",
+                      "t": 24,
+                      "ref": "Pcc0f14d2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "P15980aa5",
+              "tipo": "aaba",
+              "frasi": [
+                {
+                  "id": "P15980aa5-f1",
+                  "items": [
+                    {
+                      "id": "Ida5e4f36",
+                      "t": 0,
+                      "ref": "P5"
+                    },
+                    {
+                      "id": "I01178bb1",
+                      "t": 2,
+                      "ref": "P1bcb96d8"
+                    },
+                    {
+                      "id": "I0df59ab1",
+                      "t": 6,
+                      "ref": "P1"
+                    },
+                    {
+                      "id": "I376bd361",
+                      "t": 12,
+                      "ref": "P4"
+                    },
+                    {
+                      "id": "Ifd167bb9",
+                      "t": 18,
+                      "ref": "P6b4af167"
+                    },
+                    {
+                      "id": "I4677eddc",
+                      "t": 24,
+                      "ref": "P5"
+                    },
+                    {
+                      "id": "I5d0ba526",
+                      "t": 26,
+                      "ref": "P0d674704"
+                    }
+                  ]
+                },
+                {
+                  "id": "P15980aa5-f2",
+                  "items": [
+                    {
+                      "id": "I48806af5",
+                      "t": 0,
+                      "ref": "B40388614"
+                    }
+                  ]
+                },
+                {
+                  "id": "P15980aa5-f3",
+                  "items": [
+                    {
+                      "id": "Ide52577f",
+                      "t": 0,
+                      "ref": "Bb38d2e20"
+                    }
+                  ]
+                },
+                {
+                  "id": "P15980aa5-f4",
+                  "items": [
+                    {
+                      "id": "I45be6caf",
+                      "t": 0,
+                      "ref": "P402744db"
+                    },
+                    {
+                      "id": "If3c86fa0",
+                      "t": 6,
+                      "ref": "P2"
+                    },
+                    {
+                      "id": "I74f0feac",
+                      "t": 12,
+                      "ref": "P3"
+                    },
+                    {
+                      "id": "I10fd30c4",
+                      "t": 18,
+                      "ref": "P4"
+                    },
+                    {
+                      "id": "I92252f35",
+                      "t": 24,
+                      "ref": "P4c819aef"
+                    }
+                  ]
                 }
               ]
             }
