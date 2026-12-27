@@ -1,7 +1,28 @@
 [
   {
+    "version": "v1.1.0-beta.3",
+    "date": "2026-12-27T09:20:22.754Z",
+    "changes": [
+      {
+        "type": "new",
+        "en": "At the end of the sequence there are buttons to add a Chorus, a phrase or a section, without opening Structure. To rename a section, tap its title.",
+        "it": "In fondo alla sequenza ci sono i pulsanti per aggiungere un Chorus, una frase o una sezione, senza aprire Struttura. Per cambiare nome a una sezione tocca il suo titolo."
+      },
+      {
+        "type": "new",
+        "en": "You can name each phrase: tap its title. Use the arrows to move it before or after the others, with all its moves.",
+        "it": "Puoi dare un nome a ogni frase: tocca il suo titolo. Con le frecce la sposti prima o dopo le altre, con tutti i suoi passi."
+      },
+      {
+        "type": "improved",
+        "en": "The app remembers your Google Drive sign-in even after you close it. When it expires, it renews at your first tap: the Google window may appear for a moment.",
+        "it": "L'app ricorda l'accesso a Google Drive anche quando la chiudi. Quando scade, si rinnova al primo tocco: la finestra di Google può comparire per un attimo."
+      }
+    ]
+  },
+  {
     "version": "v1.1.0-beta.2",
-    "date": "2026-12-26T19:57:41.166Z",
+    "date": "2026-12-26T19:56:42Z",
     "changes": [
       {
         "type": "improved",
