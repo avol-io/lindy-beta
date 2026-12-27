@@ -1,7 +1,18 @@
 [
   {
+    "version": "v1.1.0-beta.5",
+    "date": "2026-12-27T11:15:51.053Z",
+    "changes": [
+      {
+        "type": "new",
+        "en": "The bottom menu has Install: it shows with pictures how to add the app on iPhone, Android and computer. It goes away when you use the installed app.",
+        "it": "Nel menu in basso c'è Installa: spiega con le figure come mettere l'app su iPhone, Android e computer. Sparisce quando usi l'app installata."
+      }
+    ]
+  },
+  {
     "version": "v1.1.0-beta.4",
-    "date": "2026-12-27T09:56:34.246Z",
+    "date": "2026-12-27T09:55:16Z",
     "changes": [
       {
         "type": "new",
