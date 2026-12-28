@@ -1,7 +1,18 @@
 [
   {
+    "version": "v1.1.0-beta.8",
+    "date": "2026-12-28T11:43:52.010Z",
+    "changes": [
+      {
+        "type": "new",
+        "en": "Settings now has the Privacy policy: it explains where your data is kept and how to delete it.",
+        "it": "Nelle Impostazioni trovi l'Informativa sulla privacy: spiega dove stanno i tuoi dati e come eliminarli."
+      }
+    ]
+  },
+  {
     "version": "v1.1.0-beta.7",
-    "date": "2026-12-27T14:59:10.535Z",
+    "date": "2026-12-27T14:57:29Z",
     "changes": [
       {
         "type": "new",
