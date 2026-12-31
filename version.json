@@ -1,7 +1,7 @@
 {
-  "version": "v1.1.0-beta.8",
-  "sha": "705a7be",
-  "date": "2026-12-28T11:43:52.010Z",
+  "version": "v1.2.0-beta.1",
+  "sha": "8cd8921",
+  "date": "2026-12-31T10:18:43.778Z",
   "channel": "beta",
-  "releaseUrl": "https://github.com/avol-io/lindy/compare/v1.1.0-beta.7...v1.1.0-beta.8"
+  "releaseUrl": "https://github.com/avol-io/lindy/compare/v1.1.0...v1.2.0-beta.1"
 }

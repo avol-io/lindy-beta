@@ -1,7 +1,28 @@
 [
   {
+    "version": "v1.2.0-beta.1",
+    "date": "2026-12-31T10:18:43.778Z",
+    "changes": [
+      {
+        "type": "new",
+        "en": "Share now lets you choose what goes in the file: a sequence, a block, a move or everything. Whatever they need is added automatically. Find it next to each item and in Settings.",
+        "it": "Con Condividi scegli che cosa mettere nel file: una sequenza, un blocco, un passo o tutto. Ciò che serve si aggiunge da solo. Lo trovi accanto a ogni elemento e nelle Impostazioni."
+      },
+      {
+        "type": "new",
+        "en": "The details of moves, blocks and sequences show who created them and who edited them last. You can sign what you share with a nickname.",
+        "it": "Nei dettagli di passi, blocchi e sequenze vedi chi li ha creati e chi li ha modificati per ultimo. Quando condividi puoi firmarti con un nick."
+      },
+      {
+        "type": "improved",
+        "en": "Load file now also recognises items with the same name. For each one you can keep yours, replace it or duplicate it.",
+        "it": "Carica file riconosce anche gli elementi con lo stesso nome. Per ognuno scegli se tenere il tuo, sostituirlo o duplicarlo."
+      }
+    ]
+  },
+  {
     "version": "v1.1.0-beta.8",
-    "date": "2026-12-28T11:43:52.010Z",
+    "date": "2026-12-28T11:42:22Z",
     "changes": [
       {
         "type": "new",
